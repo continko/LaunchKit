@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env
+.env.local
+dist/
+prisma/migrations/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
